@@ -112,3 +112,8 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+
+# Assets de terceros (iThappy), se reinstalan desde la Asset Store
+/Assets/ithappy/
+/Assets/ithappy.meta
